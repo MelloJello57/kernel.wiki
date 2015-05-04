@@ -1,3 +1,5 @@
+# Building
+Below are instructions on how to build the kernel
 
 ### Preparing for the build
 First, you'll need to make sure you have the following installed:
